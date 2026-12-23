@@ -35,7 +35,7 @@ node last-seen.mjs 2000-01-01
 How many minutes can a birth time be off before something in the chart changes? We moved each birth minute by minute, both ways, and watched the Rising sign, the Midheaven sign, the Moon sign and the Placidus house of the Sun, the Moon and the eight planets, Pluto included.
 
 - In half of the charts something changes within 4 minutes.
-- Within 15 minutes, that is true of 97%.
+- Within 15 minutes, that is true of 96%.
 
 Columns: city, latitude, births, the median margin, and the share of charts in which anything, or the Rising sign alone, changes within 5, 15 or 30 minutes.
 
