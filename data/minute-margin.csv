@@ -1,0 +1,13 @@
+city,latitude,births,median_minutes_to_first_change,first_change_within_5_min_pct,first_change_within_15_min_pct,rising_change_within_5_min_pct,rising_change_within_15_min_pct,rising_change_within_30_min_pct
+Quito,-0.18,1000,4,63.4,96.3,7.4,24.6,49.2
+Singapore,1.35,1000,4,60.9,96.7,6.5,23.3,50.1
+Mumbai,19.08,1000,4,64.5,96.8,8.8,24.4,49.9
+Mexico City,19.43,1000,4,66.7,96.5,8.3,25.7,48.6
+São Paulo,-23.55,1000,4,67,96.8,8.6,24.9,50.7
+Sydney,-33.87,1000,4,62.3,96.2,7.6,24,50.1
+Tokyo,35.68,1000,4,63.8,96.5,6.9,22.7,49.6
+New York,40.71,1000,4,64.6,97,7.7,24.5,50.6
+Paris,48.86,1000,4,65.9,96,9.3,25.1,48.6
+London,51.51,1000,4,65.2,97.8,7.3,23.8,48.5
+Stockholm,59.33,1000,4,64.4,96.7,7.3,23.6,43.8
+Reykjavik,64.15,1000,4,61.8,94.6,8.1,20.3,36.3
