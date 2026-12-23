@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: Please credit the method by name with a link to its page.
+title: "Lunonis methods: open data for Last Seen Sky, Minute Margin and Quiet Days"
+type: dataset
+authors:
+  - name: Lunonis
+    website: https://lunonis.com
+url: https://lunonis.com/methods
+repository: https://github.com/lunonis/lunonis-methods
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-23
